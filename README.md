@@ -12,5 +12,5 @@ Duel Taktik adalah game pertarungan berbasis teks 1 lawan 1 melawan komputer. Pe
 
 ## Aturan Game
 - **Serang (-20 Energi):** Memberi 25 damage ke lawan. Menang melawan Ambil HP, tapi tertahan jika lawan memakai Perisai.
-- **Perisai (+25 Energi):** Menahan serangan lawan sekaligus mengisi energi, tapi lemah jika lawan memakai Ambil HP.
-- **Ambil HP (0 Energi):** Tidak butuh energi. Menembus Perisai dan menyedot 20 HP lawan, tapi kalah jika lawan memilih Serang.
+- **Perisai (+25 Energi):** Menahan serangan lawan sekaligus mengisi energi tapi lemah jika lawan memakai Ambil HP.
+- **Ambil HP (0 Energi):** Tidak butuh energi. Menembus Perisai dan menyedot 20 HP lawan tapi kalah jika lawan memilih Serang.
